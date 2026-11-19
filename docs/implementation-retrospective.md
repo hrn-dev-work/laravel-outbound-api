@@ -22,6 +22,14 @@
 
 <!-- 以下、新しいエントリをこの行の上に追加 -->
 
+### 2026-11-19 — Layer A 検証スクリプトの不足分と README 対訳
+
+- **変更**: `scripts/secret-audit.sh`（ソース根が無いときを指摘にしない）· `scripts/verify-security-baseline.sh`（Dependabot のバージョン更新 PR は既定オフ）· `README.md` / `README.en.md` の対訳
+- **良かった点**: main より新しい README と security 文書、workflow、branch protection はそのまま残した
+- **改善点**: 無
+- **ルール更新**: 無
+- **次回テスト**: `bash scripts/secret-audit.sh --strict`
+
 ### 2026-08-01 — S2 公開 API（Render）と DoD クローズ
 
 - **変更**: Laravel outbound mock API · Docker Compose · Render Blueprint · README DoD Yes

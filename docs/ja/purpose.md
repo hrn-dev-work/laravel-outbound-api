@@ -61,6 +61,6 @@
 
 ## DoD（S2）
 
-README の「S2 DoD」と [sample-card-s2.md](./sample-card-s2.md): smoke/テスト緑、README ケース、公開 URL（リポ + ホスト API）。
+README の「S2 完了条件の状態」と [sample-card-s2.md](./sample-card-s2.md): smoke/テスト緑、README ケース、公開 URL（リポ + ホスト API）。
 
 English: [../en/purpose.md](../en/purpose.md)
